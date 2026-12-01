@@ -1,0 +1,12 @@
+CACHE MANIFEST 
+# UI cleanup 2026-12-01
+
+CACHE: 
+../img.jpg
+../style.css
+goldhen_2.4b18.14.bin
+index.html
+505\exploit.js
+
+NETWORK: 
+* 
